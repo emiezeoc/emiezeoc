@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @emiezeoc
-- 👀 I’m interested in learn programming
-- 🌱 I’m currently learning r/argentina programa
+
 
 - 📫 How to reach me ... https://www.linkedin.com/emiezeoc / emiezeoc@gmail.com
 <!---
